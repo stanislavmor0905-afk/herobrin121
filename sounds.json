@@ -1,0 +1,35 @@
+{
+  "herobrine_footstep": {
+    "category": "hostile",
+    "sounds": [
+      "herobrinemod:herobrine/footstep1",
+      "herobrinemod:herobrine/footstep2",
+      "herobrinemod:herobrine/footstep3"
+    ]
+  },
+  "herobrine_distant_laugh": {
+    "category": "ambient",
+    "sounds": [
+      "herobrinemod:herobrine/distant_laugh1",
+      "herobrinemod:herobrine/distant_laugh2"
+    ]
+  },
+  "herobrine_ambient_drone": {
+    "category": "ambient",
+    "sounds": [
+      { "name": "herobrinemod:herobrine/ambient_drone", "stream": true }
+    ]
+  },
+  "herobrine_jumpscare": {
+    "category": "hostile",
+    "sounds": [
+      "herobrinemod:herobrine/jumpscare_sting"
+    ]
+  },
+  "herobrine_vanish": {
+    "category": "hostile",
+    "sounds": [
+      "herobrinemod:herobrine/vanish_whoosh"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="herobrinemod"
+version="1.0.0"
+displayName="Herobrine Horror Mod"
+authors="You"
+description='''
+Атмосферный хоррор-мод: редкие появления Херобрина, звуки шагов,
+эмбиент-звуки и jumpscare-механика. Персонаж не наносит урон — только пугает.
+'''
+
+[[dependencies.herobrinemod]]
+    modId="forge"
+    mandatory=true
+    versionRange="[54,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.herobrinemod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.4,1.22)"
+    ordering="NONE"
+    side="BOTH"
